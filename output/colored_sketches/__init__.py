@@ -1,0 +1,1 @@
+# Colored sketches output directory

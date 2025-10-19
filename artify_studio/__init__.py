@@ -1,0 +1,1 @@
+# Artify Studio - AI-Powered Art Generation Application

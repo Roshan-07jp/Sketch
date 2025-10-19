@@ -1,0 +1,1 @@
+# Pencil sketches output directory
